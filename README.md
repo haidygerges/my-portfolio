@@ -55,18 +55,6 @@ npm run dev
 
 ---
 
-## 🌐 Deploy (Backend on Render)
-
-1. Push this repo to GitHub
-2. Go to [render.com](https://render.com) → New Web Service
-3. Connect your GitHub repo
-4. Set **Root Directory** to `src`
-5. Set **Build Command**: `npm install`
-6. Set **Start Command**: `node server.js`
-7. Add your environment variables from `.env` in the Render dashboard
-8. Deploy! 🎉
-
----
 
 ## 📬 Contact
 **Haidy Gerges** — haidygerges07@gmail.com
