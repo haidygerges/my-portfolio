@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Haidy Gerges | MERN Stack Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300;400;500;600&family=Syne:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- Particles -->
+<div class="particles" id="particles"></div>
+
+<nav>
+  <a class="nav-logo" href="#home">Haidy</a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#education">Education</a></li>
+    <li><a href="#certificates">Certificates</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <div class="hamburger" id="hamburger">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#about" onclick="closeMobile()">About</a>
+  <a href="#skills" onclick="closeMobile()">Skills</a>
+  <a href="#education" onclick="closeMobile()">Education</a>
+  <a href="#certificates" onclick="closeMobile()">Certificates</a>
+  <a href="#projects" onclick="closeMobile()">Projects</a>
+  <a href="#contact" onclick="closeMobile()">Contact</a>
+</div>
+
+<!-- ═══ HERO ═══ -->
+<section id="home">
+  <div class="hero-left">
+    <p class="hero-greeting fade-up d1">// Welcome to my portfolio</p>
+    <h1 class="hero-name fade-up d2">Hi, I'm<br/>Haidy Gerges</h1>
+    <p class="hero-title fade-up d3"><span id="typewriter" class="typewriter"></span></p>
+    <p class="hero-desc fade-up d3">// Building secure APIs, full-stack apps,<br/>// and scalable web solutions with Node.js,<br/>// React, Express &amp; MongoDB.</p>
+    <div class="hero-btns fade-up d4">
+      <a href="#contact" class="btn-primary">Contact Me</a>
+      <a href="#projects" class="btn-outline">View Projects</a>
+    </div>
+    <div class="hero-social fade-up d4">
+      <a href="https://www.linkedin.com/in/haidy-gerges" target="_blank"><i class="fab fa-linkedin"></i></a>
+      <a href="https://github.com/haidygerges" target="_blank"><i class="fab fa-github"></i></a>
+      <a href="mailto:haidygerges07@gmail.com"><i class="fas fa-envelope"></i></a>
+    </div>
+  </div>
+  <div class="hero-right fade-up d2">
+    <div class="code-block">
+      <div class="code-header">
+        <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
+        <span class="code-filename">haidy.js</span>
+      </div>
+      <div class="code-body"><pre>
+<span class="kw">const</span> <span class="fn">mernDeveloper</span> = {
+
+  <span class="prop">name</span>:  <span class="str">'Haidy Gerges'</span>,
+  <span class="prop">title</span>: <span class="str">'MERN Stack Developer'</span>,
+
+  <span class="prop">backend</span>: <span class="arr">[</span>
+    <span class="str">'Node.js'</span>, <span class="str">'Express.js'</span>,
+    <span class="str">'REST APIs'</span>, <span class="str">'JWT Auth'</span>,
+    <span class="str">'MongoDB'</span>
+  <span class="arr">]</span>,
+
+  <span class="prop">frontend</span>: <span class="arr">[</span>
+    <span class="str">'React'</span>, <span class="str">'HTML'</span>, <span class="str">'CSS'</span>,
+    <span class="str">'JavaScript'</span>, <span class="str">'Tailwind'</span>
+  <span class="arr">]</span>,
+
+  <span class="prop">tools</span>: <span class="arr">[</span><span class="str">'Git'</span>, <span class="str">'Postman'</span>, <span class="str">'VS Code'</span><span class="arr">]</span>,
+
+  <span class="prop">hardWorker</span>:    <span class="val">true</span>,
+  <span class="prop">quickLearner</span>:  <span class="val">true</span>,
+  <span class="prop">problemSolver</span>: <span class="val">true</span>,
+
+  <span class="prop">hireable</span>: <span class="kw">function</span>() {
+    <span class="kw">return</span> <span class="val">true</span>;
+  }
+}</pre></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ ABOUT ═══ -->
+<section id="about">
+  <p class="section-label reveal">// 01. about_me</p>
+  <h2 class="section-title reveal delay-1">About Me</h2>
+  <div class="section-line reveal delay-2"></div>
+  <div class="about-grid">
+    <div class="about-img-wrap reveal left delay-1">
+      <div class="profile-circle-container">
+        <div class="ring"></div>
+        <div class="ring2"></div>
+        <div class="profile-circle">
+          <img src="./images/haidy.jpg" alt="Haidy Gerges" />
+        </div>
+      </div>
+    </div>
+    <div class="about-text reveal right delay-2">
+      <p>I'm <strong>Haidy Gerges Nakla</strong>, a motivated MERN Stack Developer passionate about building modern, secure, and scalable web applications.</p>
+      <p>I have hands-on experience building REST APIs, authentication systems, admin panels, and full-stack applications using <strong>Node.js, Express.js, React, and MongoDB</strong>.</p>
+      <p>I recently completed my graduation project <strong>Kemet Tourism Website</strong> where I handled the entire backend, connected it with the frontend, and integrated an AI travel assistant.</p>
+      <div class="about-info">
+        <div class="about-info-item"><i class="fas fa-map-marker-alt"></i><span>Sohag, Tema — Egypt</span></div>
+        <div class="about-info-item"><i class="fas fa-envelope"></i><span>haidygerges07@gmail.com</span></div>
+        <div class="about-info-item"><i class="fas fa-phone"></i><span>01222474531</span></div>
+        <div class="about-info-item"><i class="fas fa-university"></i><span>Egyptian E-Learning University (2021–2025)</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ SKILLS ═══ -->
+<section id="skills">
+  <p class="section-label reveal">// 02. skills</p>
+  <h2 class="section-title reveal delay-1">Technical Skills</h2>
+  <div class="section-line reveal delay-2"></div>
+  <div class="skills-grid">
+    <div class="skill-card reveal delay-1"><div class="skill-icon">🟢</div><span>Node.js</span></div>
+    <div class="skill-card reveal delay-2"><div class="skill-icon">⚡</div><span>Express.js</span></div>
+    <div class="skill-card reveal delay-3"><div class="skill-icon">🍃</div><span>MongoDB</span></div>
+    <div class="skill-card reveal delay-4"><div class="skill-icon">🔐</div><span>JWT Auth</span></div>
+    <div class="skill-card reveal delay-1"><div class="skill-icon">📡</div><span>REST APIs</span></div>
+    <div class="skill-card reveal delay-2"><div class="skill-icon">⚛️</div><span>React</span></div>
+    <div class="skill-card reveal delay-3"><div class="skill-icon">🌐</div><span>HTML5</span></div>
+    <div class="skill-card reveal delay-4"><div class="skill-icon">🎨</div><span>CSS3</span></div>
+    <div class="skill-card reveal delay-1"><div class="skill-icon">💛</div><span>JavaScript</span></div>
+    <div class="skill-card reveal delay-2"><div class="skill-icon">💨</div><span>Tailwind</span></div>
+    <div class="skill-card reveal delay-3"><div class="skill-icon">🐙</div><span>Git</span></div>
+    <div class="skill-card reveal delay-4"><div class="skill-icon">📮</div><span>Postman</span></div>
+    <div class="skill-card reveal delay-1"><div class="skill-icon">✉️</div><span>Nodemailer</span></div>
+    <div class="skill-card reveal delay-2"><div class="skill-icon">🔗</div><span>Mongoose</span></div>
+  </div>
+</section>
+
+<!-- ═══ EDUCATION ═══ -->
+<section id="education">
+  <p class="section-label reveal">// 03. education</p>
+  <h2 class="section-title reveal delay-1">Education</h2>
+  <div class="section-line reveal delay-2"></div>
+  <div class="timeline">
+    <div class="timeline-item reveal delay-1">
+      <p class="tl-date">2021 – 2025</p>
+      <h3 class="tl-title">Bachelor of Science in Information Technology</h3>
+      <p class="tl-sub">Egyptian E-Learning University</p>
+    </div>
+    <div class="timeline-item reveal delay-2">
+      <p class="tl-date">4 Months · 2024 · Score: 93.9%</p>
+      <h3 class="tl-title">Back-End Web Development Diploma (Node.js)</h3>
+      <p class="tl-sub">Software Engineering Future (SEF)</p>
+    </div>
+    <div class="timeline-item reveal delay-3">
+      <p class="tl-date">4 Months · 2024 · Score: 95.9%</p>
+      <h3 class="tl-title">Front-End Web Development Diploma</h3>
+      <p class="tl-sub">Software Engineering Future (SEF)</p>
+    </div>
+    <div class="timeline-item reveal delay-4">
+      <p class="tl-date">Aug – Sep 2024 · 120 Hours</p>
+      <h3 class="tl-title">Web Designer — Summer Training</h3>
+      <p class="tl-sub">NTI (National Telecommunication Institute) × ITIDA</p>
+    </div>
+    <div class="timeline-item reveal delay-5">
+      <p class="tl-date">May 2026</p>
+      <h3 class="tl-title">Introduction to Front-End Development</h3>
+      <p class="tl-sub">Meta — Coursera</p>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ CERTIFICATES ═══ -->
+<section id="certificates">
+  <p class="section-label reveal">// 04. certificates</p>
+  <h2 class="section-title reveal delay-1">Certificates</h2>
+  <div class="section-line reveal delay-2"></div>
+  <div class="certs-grid">
+
+    <div class="cert-card reveal delay-1" onclick="openLightbox('./images/cert_backend.jpg')">
+      <div class="cert-img-wrap">
+        <img src="./images/backend.jpg" alt="Backend Certificate" />
+        <div class="cert-img-overlay"></div>
+      </div>
+      <div class="cert-body">
+        <p class="cert-issuer">SEF · Sep 2024</p>
+        <h4 class="cert-name">Back-End Web Development Diploma (Node.js)</h4>
+        <p class="cert-score">Score: 93.9% &nbsp;|&nbsp; Duration: 4 Months</p>
+      </div>
+    </div>
+
+    <div class="cert-card reveal delay-2" onclick="openLightbox('./images/cert_frontend.jpg')">
+      <div class="cert-img-wrap">
+        <img src="./images/frontend.jpg" alt="Frontend Certificate" />
+        <div class="cert-img-overlay"></div>
+      </div>
+      <div class="cert-body">
+        <p class="cert-issuer">SEF · Jul 2024</p>
+        <h4 class="cert-name">Front-End Web Development Diploma</h4>
+        <p class="cert-score">Score: 95.9% &nbsp;|&nbsp; Duration: 4 Months</p>
+      </div>
+    </div>
+
+    <div class="cert-card reveal delay-3" onclick="openLightbox('./images/cert_web.jpg')">
+      <div class="cert-img-wrap">
+        <img src="./images/web.jpg" alt="Web Designer Certificate" />
+        <div class="cert-img-overlay"></div>
+      </div>
+      <div class="cert-body">
+        <p class="cert-issuer">NTI × ITIDA · 2024</p>
+        <h4 class="cert-name">Web Designer — Certificate of Training</h4>
+        <p class="cert-score">120 Hours &nbsp;|&nbsp; Freelancing &amp; Project Management</p>
+      </div>
+    </div>
+
+    <div class="cert-card reveal delay-4" onclick="window.open('https://coursera.org/verify/80DGOPRDIRFD','_blank')">
+      <div class="cert-img-wrap" style="background:linear-gradient(135deg,#0a66c2,#1a1a2e);display:flex;align-items:center;justify-content:center;">
+        <img src="./images/curseraFrontend.png" alt="Coursera Front-End Development Certificate" />
+        <div class="cert-img-overlay"></div>
+      </div>
+      <div class="cert-body">
+        <p class="cert-issuer">Meta × Coursera · May 2026</p>
+        <h4 class="cert-name">Introduction to Front-End Development</h4>
+        <p class="cert-score"><span style="color:var(--purple);">Click to Verify ↗</span></p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ═══ PROJECTS ═══ -->
+<section id="projects">
+  <p class="section-label reveal">// 05. projects</p>
+  <h2 class="section-title reveal delay-1">Projects</h2>
+  <div class="section-line reveal delay-2"></div>
+  <div class="projects-grid">
+
+    <div class="project-card reveal delay-1">
+      <div class="proj-slider" id="s-kemet">
+        <img src="./images/kemet1.png" class="active" alt="Kemet 1"/>
+        <img src="./images/kemet2.png" alt="Kemet 2"/>
+        <img src="./images/kemet3.png" alt="Kemet 3"/>
+        <div class="slider-dots">
+          <span class="on" onclick="goSlide('s-kemet',0)"></span>
+          <span onclick="goSlide('s-kemet',1)"></span>
+          <span onclick="goSlide('s-kemet',2)"></span>
+        </div>
+      </div>
+      <div class="project-body">
+        <div class="project-tags"><span class="tag">Node.js</span><span class="tag">Express</span><span class="tag">MongoDB</span><span class="tag">React</span><span class="tag">AI</span></div>
+        <h3 class="project-name">Kemet Tourism Website 🎓</h3>
+        <p class="project-desc">Graduation project — AI-powered Egypt tourism platform. Built the entire backend, connected it with the frontend, and integrated an AI travel assistant for custom itineraries.</p>
+        <div class="project-links">
+          <a href="https://github.com/haidygerges/KemetTourismWebSite.git" target="_blank"><i class="fab fa-github"></i> GitHub</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="project-card reveal delay-2">
+      <div class="proj-slider" id="s-salary">
+        <img src="./images/salary1.png" class="active" alt="Salary login"/>
+        <img src="./images/salary2.png" alt="Salary form"/>
+        <img src="./images/salary3.png" alt="Salary records"/>
+        <img src="./images/salary4.png" alt="Salary profile"/>
+        <div class="slider-dots">
+          <span class="on" onclick="goSlide('s-salary',0)"></span>
+          <span onclick="goSlide('s-salary',1)"></span>
+          <span onclick="goSlide('s-salary',2)"></span>
+          <span onclick="goSlide('s-salary',3)"></span>
+        </div>
+      </div>
+      <div class="project-body">
+        <div class="project-tags"><span class="tag">React</span><span class="tag">JavaScript</span><span class="tag">Tailwind</span></div>
+        <h3 class="project-name">Salary App</h3>
+        <p class="project-desc">Employee salary management system with admin login, salary calculations including bonuses, penalties, extra hours, taxes, and multi-currency support.</p>
+        <div class="project-links">
+          <a href="https://haidygerges.github.io/salary-app/" target="_blank"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="project-card reveal delay-3">
+      <div class="proj-slider" id="s-paperly">
+        <img src="./images/paperly2.png" class="active" alt="Paperly Home"/>
+        <img src="./images/paperly1.png" alt="Paperly Shop"/>
+        <img src="./images/paperly3.png" alt="Paperly Cart"/>
+        <img src="./images/paperly4.png" alt="Paperly Checkout"/>
+        <div class="slider-dots">
+          <span class="on" onclick="goSlide('s-paperly',0)"></span>
+          <span onclick="goSlide('s-paperly',1)"></span>
+          <span onclick="goSlide('s-paperly',2)"></span>
+          <span onclick="goSlide('s-paperly',3)"></span>
+        </div>
+      </div>
+      <div class="project-body">
+        <div class="project-tags"><span class="tag">React</span><span class="tag">JavaScript</span><span class="tag">CSS</span></div>
+        <h3 class="project-name">Paperly Store</h3>
+        <p class="project-desc">Premium stationery e-commerce with product filtering by category, shopping cart, order summary, and full checkout with shipping details.</p>
+        <div class="project-links">
+          <a href="https://github.com/haidygerges/paperly-store.git" target="_blank"><i class="fab fa-github"></i> GitHub</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="project-card reveal delay-1">
+      <div class="proj-slider" id="s-sport">
+        <img src="./images/sportzone.png" class="active" alt="SportZone"/>
+        <div class="slider-dots">
+          <span class="on" onclick="goSlide('s-sport',0)"></span>
+        </div>
+      </div>
+      <div class="project-body">
+        <div class="project-tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">API</span></div>
+        <h3 class="project-name">SportZone</h3>
+        <p class="project-desc">Sports &amp; news portal with live scores, exchange rates, currency converter, and categorized real-time news from multiple APIs.</p>
+        <div class="project-links">
+          <a href="https://haidygerges.github.io/sportzone/" target="_blank"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="project-card reveal delay-2">
+      <div class="proj-slider" id="s-todo">
+        <img src="./images/todo2.png" class="active" alt="ToDo App"/>
+        <img src="./images/todo1.png" alt="ToDo with tasks"/>
+        <div class="slider-dots">
+          <span class="on" onclick="goSlide('s-todo',0)"></span>
+          <span onclick="goSlide('s-todo',1)"></span>
+        </div>
+      </div>
+      <div class="project-body">
+        <div class="project-tags"><span class="tag">React</span><span class="tag">Tailwind</span><span class="tag">JavaScript</span></div>
+        <h3 class="project-name">To Do List</h3>
+        <p class="project-desc">Feature-rich task manager with drag &amp; drop reordering, dark mode, filters (active / completed / important), deadlines, and search.</p>
+        <div class="project-links">
+          <a href="https://haidygerges.github.io/to-do/" target="_blank"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="project-card reveal delay-3">
+      <div class="proj-slider" id="s-interno">
+        <img src="./images/interno1.png" class="active" alt="Interno 1"/>
+        <img src="./images/interno2.png" alt="Interno 2"/>
+        <div class="slider-dots">
+          <span class="on" onclick="goSlide('s-interno',0)"></span>
+          <span onclick="goSlide('s-interno',1)"></span>
+        </div>
+      </div>
+      <div class="project-body">
+        <div class="project-tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div>
+        <h3 class="project-name">Interno</h3>
+        <p class="project-desc">Modern interior design agency website with multi-page layout, services section, and clean professional aesthetic.</p>
+        <div class="project-links">
+          <a href="https://haidygerges.github.io/interno/" target="_blank"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="project-card reveal delay-1">
+      <div class="proj-slider" id="s-jalebi">
+        <img src="./images/jalebi1.png" class="active" alt="Jalebi 1"/>
+        <img src="./images/jalebi2.png" alt="Jalebi 2"/>
+        <div class="slider-dots">
+          <span class="on" onclick="goSlide('s-jalebi',0)"></span>
+          <span onclick="goSlide('s-jalebi',1)"></span>
+        </div>
+      </div>
+      <div class="project-body">
+        <div class="project-tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div>
+        <h3 class="project-name">Jalebi Restaurant</h3>
+        <p class="project-desc">Restaurant landing page with hero section, services cards, and menu highlights. My first complete website project.</p>
+        <div class="project-links">
+          <a href="https://haidygerges.github.io/first-website/" target="_blank"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="project-card reveal delay-2">
+      <div class="proj-slider" id="s-auth">
+        <img src="./images/auth.png" class="active" alt="Auth System"/>
+        <div class="slider-dots">
+          <span class="on" onclick="goSlide('s-auth',0)"></span>
+        </div>
+      </div>
+      <div class="project-body">
+        <div class="project-tags"><span class="tag">Node.js</span><span class="tag">JWT</span><span class="tag">MongoDB</span><span class="tag">Nodemailer</span></div>
+        <h3 class="project-name">Authentication System</h3>
+        <p class="project-desc">Secure REST API for user registration, login, and email verification using JWT authentication and Nodemailer for email confirmation.</p>
+        <div class="project-links">
+          <a href="https://github.com/haidygerges/authentication-system.git" target="_blank"><i class="fab fa-github"></i> GitHub</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="project-card reveal delay-3">
+      <div class="proj-slider" id="s-booking">
+        <img src="./images/booking.png" class="active" alt="Booking Backend"/>
+        <div class="slider-dots">
+          <span class="on" onclick="goSlide('s-booking',0)"></span>
+        </div>
+      </div>
+      <div class="project-body">
+        <div class="project-tags"><span class="tag">Node.js</span><span class="tag">Express</span><span class="tag">MongoDB</span></div>
+        <h3 class="project-name">Trip Booking API</h3>
+        <p class="project-desc">Full-stack trip booking — RESTful API backend with Node.js &amp; Express, MongoDB for storage, connected with a custom HTML/CSS/JS frontend.</p>
+        <div class="project-links">
+          <a href="https://github.com/haidygerges/booking-backend.git" target="_blank"><i class="fab fa-github"></i> GitHub</a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ═══ CONTACT ═══ -->
+<section id="contact">
+  <p class="section-label reveal">// 06. contact</p>
+  <h2 class="section-title reveal delay-1">Get In Touch</h2>
+  <div class="section-line reveal delay-2"></div>
+  <div class="contact-grid">
+    <div class="contact-info reveal left delay-2">
+      <p>I'm currently open to internship and job opportunities. If you have a project in mind or just want to say hi — my inbox is always open!</p>
+      <div class="contact-items">
+        <div class="contact-item"><i class="fas fa-envelope"></i><a href="mailto:haidygerges07@gmail.com">haidygerges07@gmail.com</a></div>
+        <div class="contact-item"><i class="fas fa-phone"></i><span>01222474531</span></div>
+        <div class="contact-item"><i class="fab fa-linkedin"></i><a href="https://www.linkedin.com/in/haidy-gerges" target="_blank">linkedin.com/in/haidy-gerges</a></div>
+        <div class="contact-item"><i class="fab fa-github"></i><a href="https://github.com/haidygerges" target="_blank">github.com/haidygerges</a></div>
+        <div class="contact-item"><i class="fas fa-map-marker-alt"></i><span>Sohag, Tema — Egypt</span></div>
+      </div>
+    </div>
+    <div class="contact-form reveal right delay-3">
+      <div class="form-group">
+        <label>// your_name</label>
+        <input id="contact-name" type="text" placeholder="Your Name" />
+      </div>
+      <div class="form-group">
+        <label>// your_email</label>
+        <input id="contact-email" type="email" placeholder="your@email.com" />
+      </div>
+      <div class="form-group">
+        <label>// message</label>
+        <textarea id="contact-message" placeholder="Your message here..."></textarea>
+      </div>
+      <button class="btn-send" id="btn-send" onclick="submitContact()">
+        Send Message <i class="fas fa-paper-plane" style="margin-left:.5rem"></i>
+      </button>
+      <p id="form-feedback" style="font-size:.88rem;margin-top:.5rem;display:none;"></p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>Designed &amp; Built by <span>Haidy Gerges</span> · 2026</p>
+  <p style="margin-top:.5rem;font-size:.78rem;"><span>&lt;/&gt;</span> with Node.js · React · Express · MongoDB</p>
+</footer>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox" onclick="closeLightbox()">
+  <span class="lightbox-close" onclick="closeLightbox()">&times;</span>
+  <img id="lightbox-img" src="" alt="Certificate" onclick="event.stopPropagation()" />
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
